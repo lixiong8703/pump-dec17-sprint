@@ -41,6 +41,11 @@ Baseline shipped parameters:
 - at 2x fees the same trades net -35,982,820 lamports (-0.035983 SOL)
 - concentration: the best coins carry the result; net without the top
   gainers is about -0.175 SOL, so the dev profit leans on a few coins
+- stress (grade-local --stress 10, rebuilt copies of the dev window):
+  median -0.05 SOL, p10 -0.07, p90 +0.07; 7 of 10 copies lost money
+  and the dev score sits above 7 of 10. The copies are a spread, not
+  a forecast, but they say plainly that this dev score leans on this
+  window's particular coins
 
 ## One-at-a-time parameter scan on this kit's dev window
 
