@@ -28,6 +28,10 @@ environment or network: the two harness executions are byte-identical.
 
 ## Dev-window measurement (this kit, grade-local, process driver)
 
+Note: this kit's dev dataset hash (b661ceee...) is the same dev window
+as the Dec 16 sprint kit, so the scan below is same-window reuse, not
+fresh-window evidence. The final window is unseen either way.
+
 Baseline shipped parameters:
 
 - net_pnl +22,433,157 lamports (+0.022433 SOL), beats hold-cash (0)
